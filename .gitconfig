@@ -58,6 +58,7 @@
   rba = rebase --abort
   pick = cherry-pick
   wip = commit --allow-empty -m '[ci skip] WIP'
+  wt = worktree
   # require peco (https://github.com/peco/peco)
   lsc = !git ls-files | peco | xargs -t cat
   lso = !git ls-files | peco | xargs -t open
@@ -76,7 +77,7 @@
   list-pr = !gh pr list
   list-issue = !gh issue list
   list-myissue = !gh issue list --assignee @me
-  # require fzf
-  tig = "!git log --oneline --color=always | fzf --ansi --reverse --prompt 'Select a commit ' --preview 'git show --stat --patch --color=always {1}' | awk '{print $1}' | xargs git show"
+  # require delta
+  tui = !delta tui
   # require GitHub Desktop App (https://desktop.github.com/)
   app = !github .
