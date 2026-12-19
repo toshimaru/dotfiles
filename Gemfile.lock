@@ -35,11 +35,11 @@ GEM
       prism (>= 1.5, < 3)
     net-scp (4.2.2)
       net-ssh (>= 2.6.5, < 9.0.0)
-    net-ssh (8.2.0)
+    net-ssh (8.3.0)
       logger
       openssl (>= 3.2.0)
     net-telnet (0.2.0)
-    openssl (4.0.2)
+    openssl (4.1.0)
     prism (2.3.0)
     prism (2.3.0-arm64-darwin)
     rainbow (3.1.1)
