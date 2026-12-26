@@ -38,7 +38,6 @@ homebrew_cask_package_names:
   - bartender
   - brave-browser
   - chatgpt
-  - chatgpt-classic
   - choosy
   - claude
   - codex
@@ -57,11 +56,9 @@ homebrew_cask_package_names:
   - google-drive
   - google-japanese-ime
   - imageoptim
-  - insomnia
   - krisp
   - minecraft
   - notion
-  - notion-calendar
   - pulsar
   - raycast
   - screen-studio
