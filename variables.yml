@@ -35,15 +35,13 @@ homebrew_package_names:
   - zsh
 
 homebrew_cask_package_names:
-  - bartender
   - brave-browser
   - chatgpt
-  - chatgpt-classic
   - choosy
   - claude
-  - codex
   - cleanshot
   - cloudflare-warp
+  - codex
   - deckset
   - devtoys
   - discord
@@ -57,18 +55,17 @@ homebrew_cask_package_names:
   - google-drive
   - google-japanese-ime
   - imageoptim
-  - insomnia
   - krisp
   - minecraft
   - notion
-  - notion-calendar
   - pulsar
-  - raycast
   - screen-studio
   - sequel-ace
   - slack
   - spotify
   - sublime-text
+  - thaw
+  - tinycast
   - typora
   - visual-studio-code
   - wireshark-app
