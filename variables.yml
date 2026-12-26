@@ -40,9 +40,9 @@ homebrew_cask_package_names:
   - chatgpt
   - choosy
   - claude
-  - codex
   - cleanshot
   - cloudflare-warp
+  - codex
   - deckset
   - devtoys
   - discord
@@ -60,12 +60,12 @@ homebrew_cask_package_names:
   - minecraft
   - notion
   - pulsar
-  - raycast
   - screen-studio
   - sequel-ace
   - slack
   - spotify
   - sublime-text
+  - tinycast
   - typora
   - visual-studio-code
   - wireshark-app
