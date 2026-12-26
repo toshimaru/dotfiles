@@ -16,7 +16,7 @@ resources:
 
   <%- macos_version = Gem::Version.new(`sw_vers -productVersion`.strip) -%>
   <%- homebrew_cask_package_names.each do |homebrew_cask_package_name| -%>
-  <%- minimum_macos_version = homebrew_cask_minimum_macos_versions[homebrew_cask_package_name] -%>
+  <%- minimum_macos_version = homebrew_cask_minimum_macos_versions.fetch(homebrew_cask_package_name, nil) -%>
   <%- next if minimum_macos_version && macos_version < Gem::Version.new(minimum_macos_version) -%>
   - type: homebrew_cask_package
     name: <%= homebrew_cask_package_name %>
