@@ -78,6 +78,10 @@ homebrew_cask_package_names:
   # - windowkeys
   # - zoom
 
+homebrew_cask_minimum_macos_versions:
+  thaw: "27"
+  tinycast: "26"
+
 vscode_package_names:
   - aaron-bond.better-comments
   - arcticicestudio.nord-visual-studio-code
