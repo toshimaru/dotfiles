@@ -35,7 +35,6 @@ homebrew_package_names:
   - zsh
 
 homebrew_cask_package_names:
-  - bartender
   - brave-browser
   - chatgpt
   - choosy
@@ -65,6 +64,7 @@ homebrew_cask_package_names:
   - slack
   - spotify
   - sublime-text
+  - thaw
   - tinycast
   - typora
   - visual-studio-code
